@@ -1,2 +1,2 @@
 # Solution-of-exercises-in-30-Days-of-Python
-By Anh Tuan Than:)
+This is all the solution for day 2
